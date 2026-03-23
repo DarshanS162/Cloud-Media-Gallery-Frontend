@@ -2,7 +2,7 @@ import axios from "axios";
 import * as auth from "../services/auth";
 
 export const api = axios.create({
-  baseURL: 'http://192.168.1.79:4000/api',
+  baseURL: 'http://3.110.173.238:3000/api',
 });
 
 

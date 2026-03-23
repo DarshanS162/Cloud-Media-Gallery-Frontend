@@ -76,11 +76,10 @@ export async function refreshSession(current: Session): Promise<Session> {
     if (!userSession) {
       throw new Error('No session found');
     }
-    console.log('userSession', userSession);
-    const res = await axios.post('http://192.168.1.79:4000/api/users/renew-refresh-token', {
+
+    const res = await axios.post('http://3.110.173.238:3000/api/users/renew-refresh-token', {
       refreshToken: userSession.refreshToken,
     });
-    console.log('res', res);
     const next: Session = {
       ...current,
       accessToken: res.data.accessToken,

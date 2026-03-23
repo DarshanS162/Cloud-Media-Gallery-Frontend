@@ -43,7 +43,6 @@ export async function simulateUpload(
     type: fileType,
   } as any);
 
-  console.log('Uploading file:', { fileUri, filename, fileType });
 
   try {
     const res = await api.post('/media/upload', form, {
@@ -58,7 +57,6 @@ export async function simulateUpload(
     });
 
     const normalized = normalizeMediaItem(res.data, fileUri);
-    console.log('Upload successful:', normalized);
     return normalized;
   } catch (error: any) {
     console.error('Upload failed:', error?.response?.data || error.message || error);

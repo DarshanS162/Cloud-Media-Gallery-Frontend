@@ -61,7 +61,7 @@ export function GalleryScreen({}: Props) {
   const CIRCLE_STROKE = 4;
   const CIRCLE_RADIUS = (CIRCLE_SIZE - CIRCLE_STROKE) / 2;
   const CIRCLE_CIRCUMFERENCE = 2 * Math.PI * CIRCLE_RADIUS;
-
+  
   useEffect(() => {
     if (!hasLoadedRef.current) {
       hasLoadedRef.current = true;
@@ -426,7 +426,7 @@ const styles = StyleSheet.create({
   progressName: { color: '#fff', fontSize: 12, maxWidth: 170 },
   progressText: { color: '#e5e7eb', fontSize: 11 },
   fab: { borderRadius: 26, paddingVertical: 12, paddingHorizontal: 16, elevation: 2 },
-  fabPrimary: { backgroundColor: '#2563eb' },
+  fabPrimary: { backgroundColor: '#3D5AFE' },
   fabSecondary: { backgroundColor: '#111827' },
   fabText: { color: '#fff', fontWeight: '700' },
 });
