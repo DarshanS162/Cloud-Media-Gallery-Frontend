@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "media-gallery",
+    "slug": "media-gallery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow camera access to capture photos and videos.",
+        "NSPhotoLibraryUsageDescription": "Allow photo library access to select and save media.",
+        "NSMicrophoneUsageDescription": "Allow microphone access for video recording."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow camera access to capture photos and videos.",
+          "microphonePermission": "Allow microphone access for video recording."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow photo library access to select and save media."
+        }
+      ],
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-video"
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
