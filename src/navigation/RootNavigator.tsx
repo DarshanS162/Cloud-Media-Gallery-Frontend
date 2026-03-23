@@ -7,8 +7,6 @@ import { useApp } from '../store/AppContext';
 import { FavoritesScreen } from '../screens/FavoritesScreen';
 import { GalleryScreen } from '../screens/GalleryScreen';
 import { LoginScreen } from '../screens/LoginScreen';
-import { MediaCaptureScreen } from '../screens/MediaCaptureScreen';
-import { MediaPickerScreen } from '../screens/MediaPickerScreen';
 import { ProfileScreen } from '../screens/ProfileScreen';
 import { RegisterScreen } from '../screens/RegisterScreen';
 import { AuthStackParamList, RootStackParamList, TabParamList } from './types';
@@ -69,8 +67,6 @@ function AppNavigator() {
   return (
     <RootStack.Navigator>
       <RootStack.Screen name="Tabs" component={TabsNavigator} options={{ headerShown: false }} />
-      <RootStack.Screen name="CaptureMedia" component={MediaCaptureScreen} options={{ title: 'Capture media' }} />
-      <RootStack.Screen name="PickMedia" component={MediaPickerScreen} options={{ title: 'Select media' }} />
     </RootStack.Navigator>
   );
 }
